@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+qdrant-client
+pydantic
+python-multipart
+pypdf
+tiktoken
